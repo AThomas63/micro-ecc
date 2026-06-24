@@ -1,4 +1,5 @@
 __build__/
+test/riscv/build/
 __pycache__
 *.pyc
 *.pyo
